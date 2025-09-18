@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dev 커뮤니티 - 질문과 답변</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">Dev 커뮤니티</h1>
+            <p class="tagline">IT 개발자들을 위한 질문과 답변 공간</p>
+        </div>
+    </header>
+
+    <main class="container main-grid">
+        <section class="panel" id="ask-panel">
+            <h2>질문하기</h2>
+            <form id="question-form">
+                <input type="text" id="q-title" placeholder="제목을 입력하세요" required>
+                <textarea id="q-body" placeholder="질문 내용을 상세히 입력하세요" rows="6" required></textarea>
+                <div class="form-row">
+                    <input type="text" id="q-author" placeholder="닉네임 (선택)">
+                    <button type="submit" class="btn primary">질문 등록</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="panel" id="top-panel">
+            <h2>인기 질문 Top 5</h2>
+            <ol id="top-questions" class="top-list"></ol>
+
+            <h2>인기 답변 Top 5</h2>
+            <ol id="top-answers" class="top-list"></ol>
+        </section>
+
+        <section class="panel full" id="feed-panel">
+            <h2>전체 질문</h2>
+            <div id="questions-feed"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">© Dev 커뮤니티 — 로컬에 저장됩니다 (브라우저 저장소)</div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
